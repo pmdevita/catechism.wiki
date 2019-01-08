@@ -1,3 +1,7 @@
+# Backend
+
+Details of how the Flask server and software stack should be set up.
+
 ## Parsing the ebook
 The book is indexed into separate chunks. The indexing system is of our own construction and is separate from the CCC’s verse system. A chunk is either
 * An paragraph with no verse index
