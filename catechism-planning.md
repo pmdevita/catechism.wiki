@@ -22,7 +22,7 @@ verses like `GET https://catechism.org/api/chunk/1-10`
 
 ## Viewing modes
 
-catechism will by default have an endless scrolling mode. As you scroll up and down, content will be dynamically loaded from the server to create a seamless reading experience. However, [infinite scrolling is debatable as a UI solution](https://logrocket.com/blog/infinite-scroll/) so we will also implement a page system
+catechism will by default have an endless scrolling mode. As you scroll up and down, content will be dynamically loaded from the server to create a seamless reading experience. However, [infinite scrolling is debatable as a UI solution](https://logrocket.com/blog/infinite-scroll/) so we will also implement a page system. The user will be able to toggle the mode they prefer.
 
 ## Last place reading
 
